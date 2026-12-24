@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Bruto_DUO")(type "KiCad")(uri "${KIPRJMOD}/libraries/Bruto_DUO.kicad_sym")(options "")(descr "Project power symbols"))
+  (lib (name "LCSC")(type "KiCad")(uri "${KIPRJMOD}/libraries/LCSC.kicad_sym")(options "")(descr "Unmodified LCSC/EasyEDA originals, reference only"))
+)

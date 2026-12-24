@@ -148,7 +148,7 @@ One identical cell per pin, 20 cells (14 digital, 6 analog):
 
 ### 4.5 RGB (sheet `rgb`)
 - GPIO22 → 74AHCT1G125 (VCC = `VBUS_F`, OE tied low, 100 nF) → 33 Ω → DIN of LED1 → chain to LED4. DOUT of LED4 to a test pad.
-- 100 nF at each LED between VDD and GND. LED VDD = `VBUS_F`.
+- One shared 10 µF smoothing capacitor on `VBUS_F` at the start of the chain; no per-LED capacitors (owner decision). LED VDD = `VBUS_F`.
 - Worst case 4 × 3 × 12 mA ≈ 145 mA.
 
 ### 4.6 Power budget
@@ -173,7 +173,7 @@ A plain USB 2.0 port only guarantees 500 mA; the 300 mA external budget assumes 
 | MCU | 1 | Raspberry Pi RP2354B | QFN-80 10×10 | C39843328 | [V] |
 | Inductor | 1 | Abracon AOTA-B201610S3R3-101-T, 3.3 µH | 0806 | C42411119 | [V] |
 | Crystal | 1 | Abracon ABM8-272-T3, 12 MHz, 10 pF | 3225-4P | C20625731 | [V] |
-| LDO | 1 | AMS1117-3.3 (alt: TLV1117LV33, lower dropout, same pinout) | SOT-223 | C6186 | [C] |
+| LDO | 1 | TI TLV1117LV33DCYR (owner decision; VIN max 5.5 V) | SOT-223 | C15578 | [V] |
 | USB-C | 1 | Korean Hroparts TYPE-C-31-M-12 | SMD 16P | C165948 | [V] |
 | USB ESD | 1 | USBLC6-2SC6 | SOT-23-6 | C7519 | [C] |
 | Polyfuse | 1 | 750 mA hold, ≥6 V | 1206 | — | [C] |
@@ -195,11 +195,11 @@ A plain USB 2.0 port only guarantees 500 mA; the 300 mA external budget assumes 
 | R 10 kΩ | 1 | RUN pull-up | 0402 | JLC basic | [C] |
 | R 2.2 kΩ | 1 | Power LED | 0402 | JLC basic | [C] |
 | R 10 Ω | 1 | ADC_AVDD filter | 0402 | JLC basic | [C] |
-| C 100 nF | ~20 | Decoupling (MCU pins, WS2812 ×4, buffer) | 0402 | JLC basic | [C] |
+| C 100 nF | 14 | Decoupling (MCU pins, buffer) | 0402 | JLC basic | [C] |
 | C 4.7 µF | 3 | VREG_VIN, DVDD, VREG_AVDD; X5R 6.3 V | 0402 | — | [C] |
 | C 15 pF | 2 | Crystal load, C0G | 0402 | JLC basic | [C] |
 | C 1 µF | 1 | ADC_AVDD | 0402 | JLC basic | [C] |
-| C 10 µF | 3 | VBUS_F, LDO in, 3V3 bulk | 0805 | JLC basic | [C] |
+| C 10 µF | 4 | VBUS_F, LDO in, 3V3 bulk, WS2812 5 V smoothing | 0805 | JLC basic | [C] |
 | C 22 µF | 1 | LDO out | 0805 | JLC basic | [C] |
 
 Rules for [C] items: confirm stock and the C-number on LCSC/JLCPCB by MPN on the day of ordering; prefer JLC "basic" parts for passives to avoid extended-part fees. Do not substitute the inductor or the crystal.
@@ -219,8 +219,10 @@ Rules for [C] items: confirm stock and the C-number on LCSC/JLCPCB by MPN on the
 
 ### Placement
 - **Top:** MCU roughly centre-left (short USB run, even fan-out to both header rows); crystal, inductor, SMPS caps, and all decoupling tight to the MCU as in the reference layout; LDO between USB-C and MCU; buttons near the top-left edge clear of shields; one indicator LED beside each header pin (LED long axis perpendicular to the header row); USER LED and the four WS2812s in a row in the old barrel-jack area or along the USB edge; power LED beside USB-C.
-- **Bottom:** indicator MOSFETs with their 1 kΩ and 1 MΩ resistors directly under their header pins (one SOT-363 per two adjacent pins). Nothing on the bottom under the MCU, crystal or SMPS loop: that area is unbroken ground.
-- Silkscreen: UNO pin name **and** GPIO number at every header pin; "3V3 LOGIC — NO 5V SHIELDS"; polarity dot for L1 matching the reference design.
+- **Indicators:** MOSFETs with their 1 kΩ and 1 MΩ resistors are on the top beside their header pins (one SOT-363 per two adjacent pins); all parts are on the top side.
+- **MCU orientation:** pin 1 (the dot) at the upper left when the board is viewed with USB on the left.
+- **Bottom:** no parts. Nothing under the MCU, crystal or SMPS loop: that area is unbroken ground.
+- Silkscreen: UNO pin name **and** GPIO number at every header pin; polarity dot for L1 matching the reference design.
 
 ---
 
@@ -295,7 +297,7 @@ Each package lists its output and its acceptance check. Do them in order; WP1 mu
 | O1 | USER LED colour | Same yellow-green part as the digital indicators |
 | O2 | Analog indicator loading | Always connected. Option: a cut-able solder jumper in each analog gate line for precision measurements |
 | O3 | I2C pull-ups on SDA/SCL | 4.7 kΩ fitted |
-| O4 | Indicator FET package | Dual SOT-363 on the bottom |
+| O4 | Indicator FET package | Dual SOT-363 on the top |
 | O5 | Spare GPIOs | Not broken out |
 | O6 | 5V pin back-feed protection | None (5V pin is output only, as stated in R5) |
 | O7 | D10–D13 SPI pin group | GPIO12–15 (SPI1). Alternative GPIO32–35 keeps SPI0 but puts those pins above GPIO31 |

@@ -1,0 +1,1808 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e4c4e9ca-71b8-576f-aac7-63d6b836f343")
+	(paper "A4")
+	(title_block
+		(title "Bruto-DUO-DLX: QSPI flash and PSRAM")
+		(date "2026-12-24")
+		(rev "0.1")
+		(comment 1 "RP2350B board, 16 MB flash + 8 MB PSRAM, UNO R3 form factor, 3.3 V logic only")
+	)
+	(lib_symbols
+		(symbol "Memory_Flash:W25Q128JVP"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -6.35 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "W25Q128JVP"
+				(at 7.62 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm"
+				(at 0 22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf"
+				(at 0 25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "128Mbit / 16MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, WSON-8"
+				(at 0 27.94 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flash memory SPI QPI DTR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "WSON*1EP*6x5mm*P1.27mm*EP3.4x4.3mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "W25Q128JVP_0_1"
+				(rectangle
+					(start -7.62 10.16)
+					(end 10.16 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "W25Q128JVP_1_1"
+				(pin input line
+					(at -10.16 7.62 0)
+					(length 2.54)
+					(name "~{CS}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "DO/IO_{1}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "~{WP}/IO_{2}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "DI/IO_{0}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "~{HOLD}/~{RESET}/IO_{3}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 12.7 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -12.7 90)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Bruto_DUO:3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Memory_RAM:APS6404L-3SQRx-ZR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -6.35 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "APS6404L-3SQRx-ZR"
+				(at 11.684 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS6404L_3SQR_v2_3_PKG-1954826.pdf"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "64 Mbit / 8M x 8-bits serial pseudo SRAM MEMORY, up to 133MHz, 2.7-3.6V supply, USON-8 (XSON-8)"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "qspi qpi spi psram"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*SON*3x2mm*P0.5mm*EP0.2x1.6mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "APS6404L-3SQRx-ZR_0_1"
+				(rectangle
+					(start -7.62 10.16)
+					(end 7.62 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "APS6404L-3SQRx-ZR_1_1"
+				(pin input line
+					(at -10.16 7.62 0)
+					(length 2.54)
+					(name "~{CE}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "SO/SIO1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "SIO2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "SI/SIO0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "SCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "SIO3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 12.7 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -12.7 90)
+					(length 2.54)
+					(name "EPAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "16 MB QSPI flash (boot device, chip select 0)"
+		(exclude_from_sim no)
+		(at 20.32 22.86 0)
+		(effects (font (size 2.5 2.5) (bold yes)) (justify left))
+		(uuid "8a5229d6-9ab7-5073-8386-4ca57df9724f")
+	)
+	(text "8 MB QSPI PSRAM (chip select 1 on GPIO47)"
+		(exclude_from_sim no)
+		(at 157.48 22.86 0)
+		(effects (font (size 2.5 2.5) (bold yes)) (justify left))
+		(uuid "38ed8ff2-45fc-5469-92fc-a207846026df")
+	)
+	(symbol
+		(lib_id "Memory_Flash:W25Q128JVP")
+		(at 88.9 82.55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ced88eda-e0c6-5357-b13b-c8dd11d6055f")
+		(property "Reference" "U5"
+			(at 100.33 85.09 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "W25Q128JVPIQ"
+			(at 100.33 87.63 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_DUO:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm"
+			(at 88.9 82.55 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf"
+			(at 88.9 82.55 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "16MB QSPI flash, quad enabled from factory"
+			(at 88.9 82.55 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C190862"
+			(at 88.9 82.55 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "W25Q128JVPIQ"
+			(at 88.9 82.55 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Winbond"
+			(at 88.9 82.55 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "03a7e412-4e33-52df-bd81-a671e1c8849a"))
+		(pin "2" (uuid "1c3ee0c5-4750-5a0f-bcd5-c0050cf5e8a8"))
+		(pin "3" (uuid "65b70418-d2db-5559-9984-0b07fc472295"))
+		(pin "4" (uuid "bb2fcdc6-b6f5-57b0-a52e-25bd10bf7640"))
+		(pin "5" (uuid "1afa0f1c-d99b-5097-9f62-4a6904a8ff14"))
+		(pin "6" (uuid "c8851403-2819-560c-b745-6b74c8b8a372"))
+		(pin "7" (uuid "bedc816e-6e82-5f78-843a-4e662923baf3"))
+		(pin "8" (uuid "abd9d308-9235-53aa-9e2e-67976a79d0af"))
+		(pin "9" (uuid "33c79c6f-91f6-5009-aa85-1da63bd410a3"))
+		(instances (project "bruto-duodlx" (path "/ec36c5b4-f0b4-4b20-ba0c-45faf7fa1042/0c0ec18d-0601-5ab4-8110-5a609f453f4d" (reference "U5") (unit 1))))
+	)
+	(global_label "QSPI_SS"
+		(shape input)
+		(at 53.34 74.93 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "41e3747a-2ddb-55a9-adf4-3565ad803005")
+	)
+	(global_label "QSPI_SCLK"
+		(shape input)
+		(at 53.34 77.47 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "11fe4ebb-1e53-5b51-909b-0bc8bf014735")
+	)
+	(global_label "QSPI_SD0"
+		(shape bidirectional)
+		(at 53.34 80.01 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "5fbf835a-05a9-5ce5-9019-d572d0a213f5")
+	)
+	(global_label "QSPI_SD1"
+		(shape bidirectional)
+		(at 53.34 82.55 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "4043e8ba-8707-5ef7-ab60-4989d70457ea")
+	)
+	(global_label "QSPI_SD2"
+		(shape bidirectional)
+		(at 53.34 85.09 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "cab5948d-0844-5dc6-ab9e-4fb4842f804f")
+	)
+	(global_label "QSPI_SD3"
+		(shape bidirectional)
+		(at 53.34 87.63 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "7059c4cb-6b10-54bd-8273-0cfa22bafe48")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 68.58 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "107f8194-95ff-5e74-9454-6d75d88889cb")
+		(property "Reference" "R16"
+			(at 71.12 69.85 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 71.12 72.39 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_DUO:R_0402_1005Metric"
+			(at 68.58 71.12 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 68.58 71.12 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 10k 1% 0402"
+			(at 68.58 71.12 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25744"
+			(at 68.58 71.12 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 68.58 71.12 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 68.58 71.12 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "7fa3eb25-234e-5516-af28-1364358216be"))
+		(pin "2" (uuid "e78a374b-3d33-5401-9473-ff36816baf32"))
+		(instances (project "bruto-duodlx" (path "/ec36c5b4-f0b4-4b20-ba0c-45faf7fa1042/0c0ec18d-0601-5ab4-8110-5a609f453f4d" (reference "R16") (unit 1))))
+	)
+	(symbol
+		(lib_id "Bruto_DUO:3V3")
+		(at 68.58 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "9b3333ff-146f-5885-8a13-37d837846ece")
+		(property "Reference" "#PWR701"
+			(at 71.12 66.04 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "3V3"
+			(at 68.58 63.5 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 68.58 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 68.58 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 68.58 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "f4c31029-1b87-5857-a902-392c0bf517ae"))
+		(instances (project "bruto-duodlx" (path "/ec36c5b4-f0b4-4b20-ba0c-45faf7fa1042/0c0ec18d-0601-5ab4-8110-5a609f453f4d" (reference "#PWR701") (unit 1))))
+	)
+	(symbol
+		(lib_id "Bruto_DUO:3V3")
+		(at 88.9 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "1fc1b0b8-b3d0-5061-87d4-21329c9c6105")
+		(property "Reference" "#PWR702"
+			(at 91.44 62.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "3V3"
+			(at 88.9 59.69 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 88.9 63.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 88.9 63.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 88.9 63.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "cc6c3ad4-a19f-5bff-910d-7c8e551146a0"))
+		(instances (project "bruto-duodlx" (path "/ec36c5b4-f0b4-4b20-ba0c-45faf7fa1042/0c0ec18d-0601-5ab4-8110-5a609f453f4d" (reference "#PWR702") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 106.68 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0aefc0da-2fb3-5ea0-a617-804ac23144dc")
+		(property "Reference" "C26"
+			(at 109.22 68.58 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100n"
+			(at 109.22 71.12 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_DUO:C_0402_1005Metric"
+			(at 106.68 69.85 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 106.68 69.85 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "100nF 16V X7R 0402"
+			(at 106.68 69.85 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C1525"
+			(at 106.68 69.85 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 106.68 69.85 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 106.68 69.85 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "9bef59cc-f85a-5d44-9203-a95e9122dc0b"))
+		(pin "2" (uuid "9dbf5af3-fa5b-5bc0-a9f3-1207f0adec69"))
+		(instances (project "bruto-duodlx" (path "/ec36c5b4-f0b4-4b20-ba0c-45faf7fa1042/0c0ec18d-0601-5ab4-8110-5a609f453f4d" (reference "C26") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 106.68 73.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "6b2e7e69-83a2-59b0-8244-ef70e7ca78b6")
+		(property "Reference" "#PWR703"
+			(at 109.22 72.39 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 106.68 77.47 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 106.68 73.66 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 106.68 73.66 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 106.68 73.66 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "4a22a6d7-3226-51cf-a10d-1aaae916260c"))
+		(instances (project "bruto-duodlx" (path "/ec36c5b4-f0b4-4b20-ba0c-45faf7fa1042/0c0ec18d-0601-5ab4-8110-5a609f453f4d" (reference "#PWR703") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 88.9 99.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "ebd925d9-7968-5cf2-bb19-98ddc990c292")
+		(property "Reference" "#PWR704"
+			(at 91.44 97.79 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 88.9 102.87 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 88.9 99.06 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 88.9 99.06 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 88.9 99.06 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "d70a3d14-1324-5ce9-b391-d80d03d5fb75"))
+		(instances (project "bruto-duodlx" (path "/ec36c5b4-f0b4-4b20-ba0c-45faf7fa1042/0c0ec18d-0601-5ab4-8110-5a609f453f4d" (reference "#PWR704") (unit 1))))
+	)
+	(symbol
+		(lib_id "Memory_RAM:APS6404L-3SQRx-ZR")
+		(at 226.06 82.55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "19afe99a-4c1f-5ea6-940f-3122e36d3c2f")
+		(property "Reference" "U6"
+			(at 237.49 85.09 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "APS6404L-3SQR-ZR"
+			(at 237.49 87.63 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_DUO:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm"
+			(at 226.06 82.55 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "https://www.pjrc.com/store/APS6404L_3SQR.pdf"
+			(at 226.06 82.55 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "8MB QSPI PSRAM, 3V"
+			(at 226.06 82.55 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C3040877"
+			(at 226.06 82.55 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "APS6404L-3SQR-ZR"
+			(at 226.06 82.55 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "AP Memory"
+			(at 226.06 82.55 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "dd40d620-8635-50cf-9b86-a3c92e9dc658"))
+		(pin "2" (uuid "fcb3da25-7cc5-5fc8-92ba-216ccdfbe9eb"))
+		(pin "3" (uuid "01a86a9c-4f88-56ae-902b-c04c73a32674"))
+		(pin "4" (uuid "91b53db8-66c0-5e9e-a65e-76b8f44cddf4"))
+		(pin "5" (uuid "b07042eb-33ea-5003-a2fc-c38737568e06"))
+		(pin "6" (uuid "2894cde3-fb44-55e9-ab9a-aaf42a8c2fc1"))
+		(pin "7" (uuid "5b00b995-fccc-5eeb-85c8-e4b89617b499"))
+		(pin "8" (uuid "6c7e5752-a2e8-58f5-b034-f37a90c08024"))
+		(pin "9" (uuid "470a88f9-b464-5649-878f-9e2188459227"))
+		(instances (project "bruto-duodlx" (path "/ec36c5b4-f0b4-4b20-ba0c-45faf7fa1042/0c0ec18d-0601-5ab4-8110-5a609f453f4d" (reference "U6") (unit 1))))
+	)
+	(global_label "PSRAM_CS"
+		(shape input)
+		(at 190.5 74.93 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "bbfd42e7-ea4d-5e90-b9f0-ae2a720ed4a8")
+	)
+	(global_label "QSPI_SCLK"
+		(shape input)
+		(at 190.5 77.47 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "8cf4112a-4827-5639-bd6f-3510c5138ef2")
+	)
+	(global_label "QSPI_SD0"
+		(shape bidirectional)
+		(at 190.5 80.01 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "b03789e2-f5cb-5289-99b9-49361b161763")
+	)
+	(global_label "QSPI_SD1"
+		(shape bidirectional)
+		(at 190.5 82.55 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "9ac00cda-7b0e-54f2-b5bb-380bb615fec8")
+	)
+	(global_label "QSPI_SD2"
+		(shape bidirectional)
+		(at 190.5 85.09 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "f013bc0b-d849-5683-b656-d5c42c02d6a4")
+	)
+	(global_label "QSPI_SD3"
+		(shape bidirectional)
+		(at 190.5 87.63 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "dd02b74e-57a9-5159-93a5-aba65a573565")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 205.74 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "688e91b2-e65e-50fe-aea9-5b31a80c8562")
+		(property "Reference" "R15"
+			(at 208.28 69.85 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 208.28 72.39 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_DUO:R_0402_1005Metric"
+			(at 205.74 71.12 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 205.74 71.12 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 10k 1% 0402"
+			(at 205.74 71.12 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25744"
+			(at 205.74 71.12 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 205.74 71.12 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 205.74 71.12 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "eabddcc8-2f26-554d-94e9-ae48671fd831"))
+		(pin "2" (uuid "cb8f365a-874f-5317-a5b2-43035faa0f48"))
+		(instances (project "bruto-duodlx" (path "/ec36c5b4-f0b4-4b20-ba0c-45faf7fa1042/0c0ec18d-0601-5ab4-8110-5a609f453f4d" (reference "R15") (unit 1))))
+	)
+	(symbol
+		(lib_id "Bruto_DUO:3V3")
+		(at 205.74 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "9bf15732-2ee4-5a06-ada1-944ab2a812dc")
+		(property "Reference" "#PWR705"
+			(at 208.28 66.04 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "3V3"
+			(at 205.74 63.5 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 205.74 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 205.74 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 205.74 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "32b20efb-2ebe-519b-8524-b3fc29c4c968"))
+		(instances (project "bruto-duodlx" (path "/ec36c5b4-f0b4-4b20-ba0c-45faf7fa1042/0c0ec18d-0601-5ab4-8110-5a609f453f4d" (reference "#PWR705") (unit 1))))
+	)
+	(symbol
+		(lib_id "Bruto_DUO:3V3")
+		(at 226.06 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "55bbadea-d46e-5022-a04e-a91523c599d2")
+		(property "Reference" "#PWR706"
+			(at 228.6 62.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "3V3"
+			(at 226.06 59.69 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 226.06 63.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 226.06 63.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 226.06 63.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "0650217f-53b3-5662-8400-f87478154b11"))
+		(instances (project "bruto-duodlx" (path "/ec36c5b4-f0b4-4b20-ba0c-45faf7fa1042/0c0ec18d-0601-5ab4-8110-5a609f453f4d" (reference "#PWR706") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 243.84 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "85115cd1-e419-5a30-91d7-0ba4ed5a1f09")
+		(property "Reference" "C27"
+			(at 246.38 68.58 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100n"
+			(at 246.38 71.12 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_DUO:C_0402_1005Metric"
+			(at 243.84 69.85 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 243.84 69.85 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "100nF 16V X7R 0402"
+			(at 243.84 69.85 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C1525"
+			(at 243.84 69.85 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 243.84 69.85 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 243.84 69.85 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "bf217e86-267b-57fc-9b05-d05f1eb99d8e"))
+		(pin "2" (uuid "9d545fa9-60b3-5437-a8ee-232543bc043f"))
+		(instances (project "bruto-duodlx" (path "/ec36c5b4-f0b4-4b20-ba0c-45faf7fa1042/0c0ec18d-0601-5ab4-8110-5a609f453f4d" (reference "C27") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 243.84 73.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "b5746875-c6b1-506b-8d5b-80b62353e80f")
+		(property "Reference" "#PWR707"
+			(at 246.38 72.39 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 243.84 77.47 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 243.84 73.66 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 243.84 73.66 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 243.84 73.66 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "db61889f-b917-565f-8bba-d41a8b1446a6"))
+		(instances (project "bruto-duodlx" (path "/ec36c5b4-f0b4-4b20-ba0c-45faf7fa1042/0c0ec18d-0601-5ab4-8110-5a609f453f4d" (reference "#PWR707") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 226.06 99.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "e70450c9-3d7c-5caf-9977-ad2fb804d546")
+		(property "Reference" "#PWR708"
+			(at 228.6 97.79 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 226.06 102.87 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 226.06 99.06 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 226.06 99.06 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 226.06 99.06 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "30d17b3b-25d5-5eae-92c1-cc95413a3694"))
+		(instances (project "bruto-duodlx" (path "/ec36c5b4-f0b4-4b20-ba0c-45faf7fa1042/0c0ec18d-0601-5ab4-8110-5a609f453f4d" (reference "#PWR708") (unit 1))))
+	)
+	(text "R16 is not fitted (DNP): this flash family does not need it.\nC26 within 2 mm of U5 pin 8." (exclude_from_sim no) (at 25.4 111.76 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "715eb8ce-b405-58b6-99d4-1eb287174380"))
+	(text "R15 must be fitted: GPIO47 floats during reset and boot, and the pull-up\nkeeps the PSRAM off the shared bus until firmware enables it.\nC27 within 2 mm of U6 pin 8." (exclude_from_sim no) (at 157.48 111.76 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "0a9efb7d-b366-5246-a777-c46bbe45d472"))
+	(text "Layout: MCU, then flash, then PSRAM as one continuous run without branches, under about 20 mm in total,\nunbroken ground below, no vias on QSPI_SCLK. Do not swap U5 for the \"IM\" version: quad mode is off by default there.\nRun the PSRAM at 75 MHz (system clock 150 MHz, divider 2); it is rated 84 MHz for general access." (exclude_from_sim no) (at 25.4 134.62 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "80280f98-c80a-5be8-8934-1e2000b1e184"))
+	(junction (at 68.58 74.93) (diameter 0) (color 0 0 0 0) (uuid "f6c6ab99-ddcb-59d2-84c0-5d87e3df26d2"))
+	(junction (at 88.9 66.04) (diameter 0) (color 0 0 0 0) (uuid "3eb1cee7-fc3d-54b7-a60e-588b250a540a"))
+	(junction (at 88.9 97.79) (diameter 0) (color 0 0 0 0) (uuid "7d214e85-cf08-5711-a746-09aac18eb632"))
+	(junction (at 205.74 74.93) (diameter 0) (color 0 0 0 0) (uuid "20815304-2175-5e57-8f8c-df0cab198ece"))
+	(junction (at 226.06 66.04) (diameter 0) (color 0 0 0 0) (uuid "6a436bd4-9767-5e3e-8324-f9d52cb3c677"))
+	(junction (at 226.06 97.79) (diameter 0) (color 0 0 0 0) (uuid "715808c7-e8b8-5b57-8721-4e2a5b77e778"))
+	(wire (pts (xy 78.74 74.93) (xy 53.34 74.93)) (stroke (width 0) (type default)) (uuid "98be36a8-04ea-5366-936c-273622d3b4f0"))
+	(wire (pts (xy 78.74 77.47) (xy 53.34 77.47)) (stroke (width 0) (type default)) (uuid "d0c3fdab-3c82-5cbb-aebe-7f2af4fab286"))
+	(wire (pts (xy 78.74 80.01) (xy 53.34 80.01)) (stroke (width 0) (type default)) (uuid "4e851d08-caa5-50c7-92e4-07ad8db85015"))
+	(wire (pts (xy 78.74 82.55) (xy 53.34 82.55)) (stroke (width 0) (type default)) (uuid "b86b3ecc-2389-5f5e-962f-0b24c2a48276"))
+	(wire (pts (xy 78.74 85.09) (xy 53.34 85.09)) (stroke (width 0) (type default)) (uuid "7fc8f3de-a8b8-508f-9d6b-3d3b1201bfb1"))
+	(wire (pts (xy 78.74 87.63) (xy 53.34 87.63)) (stroke (width 0) (type default)) (uuid "77dcf19a-74ec-5ee4-afe3-aced66e19487"))
+	(wire (pts (xy 88.9 69.85) (xy 88.9 63.5)) (stroke (width 0) (type default)) (uuid "73cd88ad-35c9-5d1a-a029-f812dafad71e"))
+	(wire (pts (xy 88.9 66.04) (xy 106.68 66.04)) (stroke (width 0) (type default)) (uuid "0fa5872b-a0a6-5cc4-b56f-fdfc06f00663"))
+	(wire (pts (xy 88.9 95.25) (xy 88.9 99.06)) (stroke (width 0) (type default)) (uuid "80fed1d2-c92a-53b5-a528-a15d1e1290e2"))
+	(wire (pts (xy 91.44 95.25) (xy 91.44 97.79)) (stroke (width 0) (type default)) (uuid "92000821-b2ff-53de-a0b2-36dd2997fbf0"))
+	(wire (pts (xy 91.44 97.79) (xy 88.9 97.79)) (stroke (width 0) (type default)) (uuid "4364938a-7ec5-5c57-9013-a42d881ae325"))
+	(wire (pts (xy 215.9 74.93) (xy 190.5 74.93)) (stroke (width 0) (type default)) (uuid "48f5ffdc-a552-59ae-b607-2566d6a7fc99"))
+	(wire (pts (xy 215.9 77.47) (xy 190.5 77.47)) (stroke (width 0) (type default)) (uuid "8fe5ea06-4b7a-5acf-b189-a09d43f1605d"))
+	(wire (pts (xy 215.9 80.01) (xy 190.5 80.01)) (stroke (width 0) (type default)) (uuid "e6a3fe08-3b78-5f6a-8ea9-94eb9d815654"))
+	(wire (pts (xy 215.9 82.55) (xy 190.5 82.55)) (stroke (width 0) (type default)) (uuid "55f4566e-0dc2-500f-a00b-d4012203c094"))
+	(wire (pts (xy 215.9 85.09) (xy 190.5 85.09)) (stroke (width 0) (type default)) (uuid "40eae74a-2bfe-571f-986b-7f57aa0848bf"))
+	(wire (pts (xy 215.9 87.63) (xy 190.5 87.63)) (stroke (width 0) (type default)) (uuid "faca9c4c-7d69-5a45-a9df-01d58438b043"))
+	(wire (pts (xy 226.06 69.85) (xy 226.06 63.5)) (stroke (width 0) (type default)) (uuid "727879b7-6690-5ddf-905c-406077c18eae"))
+	(wire (pts (xy 226.06 66.04) (xy 243.84 66.04)) (stroke (width 0) (type default)) (uuid "170aa7cc-16c7-5f61-a995-0544e7e74de7"))
+	(wire (pts (xy 226.06 95.25) (xy 226.06 99.06)) (stroke (width 0) (type default)) (uuid "4a7b8cee-d34f-5418-9e54-b35b9e4b3b25"))
+	(wire (pts (xy 228.6 95.25) (xy 228.6 97.79)) (stroke (width 0) (type default)) (uuid "f812dda3-cce2-56b9-bcdf-91c460c55f7e"))
+	(wire (pts (xy 228.6 97.79) (xy 226.06 97.79)) (stroke (width 0) (type default)) (uuid "9916dc73-3428-5292-86b6-b983eaac9c4d"))
+	(embedded_fonts no)
+)
