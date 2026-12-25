@@ -1,0 +1,2235 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3757fdde-a617-5f50-a545-6728626951d6")
+	(paper "A3")
+	(title_block
+		(title "Bruto-Quattro: SWD fan-out, reset, boot")
+		(date "2026-12-24")
+		(rev "0.1")
+		(comment 1 "4 x RP2354B, Arduino Mega form factor, 3.3 V logic only")
+	)
+	(lib_symbols
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Bruto_Quattro:3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Chip 0 programs chips 1 to 3 over SWD (470 ohm: an external probe on a chip header wins)"
+		(exclude_from_sim no)
+		(at 20.32 17.78 0)
+		(effects (font (size 2.5 2.5) (bold yes)) (justify left))
+		(uuid "45fa0b8b-3213-57ea-8788-1a4c202616ea")
+	)
+	(global_label "SWCLK1_DRV"
+		(shape input)
+		(at 55.88 40.64 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "b06a65ed-ec96-5e97-a1ab-9d6b072c4530")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 68.58 40.64 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "90e46f00-56b5-53f8-abe3-3415b8447436")
+		(property "Reference" "R49"
+			(at 68.58 38.1 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "470"
+			(at 68.58 43.18 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Bruto_Quattro:R_0402_1005Metric"
+			(at 68.58 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 68.58 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 470 1% 0402"
+			(at 68.58 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25117"
+			(at 68.58 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 68.58 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 68.58 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "29c6448a-4e9d-57eb-8a21-f583136c45a5"))
+		(pin "2" (uuid "94b0ab95-80f1-5f13-b2b9-2e00ce3b9ff8"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "R49") (unit 1))))
+	)
+	(global_label "SWCLK1"
+		(shape bidirectional)
+		(at 81.28 40.64 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "c285dd58-85d2-590b-9c51-05d7a4731fe2")
+	)
+	(global_label "SWDIO1_DRV"
+		(shape input)
+		(at 55.88 53.34 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "d20ecd11-cd83-58c2-ad5a-e7035fc1efae")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 68.58 53.34 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2a3f8d9b-4f1d-5a21-8c28-986131ea0c67")
+		(property "Reference" "R50"
+			(at 68.58 50.8 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "470"
+			(at 68.58 55.88 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Bruto_Quattro:R_0402_1005Metric"
+			(at 68.58 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 68.58 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 470 1% 0402"
+			(at 68.58 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25117"
+			(at 68.58 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 68.58 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 68.58 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "a04447ff-afec-5d21-b4c9-cbe9d3cb1e0d"))
+		(pin "2" (uuid "0b255066-aca0-555c-b5e5-171b1c16707e"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "R50") (unit 1))))
+	)
+	(global_label "SWDIO1"
+		(shape bidirectional)
+		(at 81.28 53.34 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "6a37c571-cb2f-54f2-ada2-9cf9bf000643")
+	)
+	(global_label "RST1_DRV"
+		(shape input)
+		(at 55.88 66.04 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "ffaeb936-061d-5633-9d81-0aafe2a89dd8")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 68.58 66.04 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8f359b70-58ad-5638-9974-167934cdc5b0")
+		(property "Reference" "R51"
+			(at 68.58 63.5 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "470"
+			(at 68.58 68.58 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Bruto_Quattro:R_0402_1005Metric"
+			(at 68.58 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 68.58 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 470 1% 0402"
+			(at 68.58 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25117"
+			(at 68.58 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 68.58 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 68.58 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "3f706316-4a9c-528d-8d69-196b23b259ba"))
+		(pin "2" (uuid "c5e7dd41-1622-5ab4-9567-6621847790d3"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "R51") (unit 1))))
+	)
+	(global_label "RUN1"
+		(shape bidirectional)
+		(at 81.28 66.04 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "14fe7b15-1d43-53a2-85f5-37cb2ba4cdf5")
+	)
+	(global_label "SWCLK2_DRV"
+		(shape input)
+		(at 172.72 40.64 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "4d1a04bd-5afa-5a34-bf8e-1ac900d88759")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 185.42 40.64 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e423d4b0-5dc2-5641-af36-e78d7c7dad35")
+		(property "Reference" "R52"
+			(at 185.42 38.1 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "470"
+			(at 185.42 43.18 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Bruto_Quattro:R_0402_1005Metric"
+			(at 185.42 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 185.42 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 470 1% 0402"
+			(at 185.42 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25117"
+			(at 185.42 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 185.42 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 185.42 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "4bd818b6-7e7b-563d-9a4e-574ce5d5602e"))
+		(pin "2" (uuid "3fbf3674-bfc2-56a2-8ccf-48d346f77a6f"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "R52") (unit 1))))
+	)
+	(global_label "SWCLK2"
+		(shape bidirectional)
+		(at 198.12 40.64 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "218712b7-500d-5be4-bae1-1825c35c2c17")
+	)
+	(global_label "SWDIO2_DRV"
+		(shape input)
+		(at 172.72 53.34 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "7b653963-9892-5923-9cdc-db16bb121801")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 185.42 53.34 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bc0664d8-553c-5da5-bc24-3577ae652491")
+		(property "Reference" "R53"
+			(at 185.42 50.8 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "470"
+			(at 185.42 55.88 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Bruto_Quattro:R_0402_1005Metric"
+			(at 185.42 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 185.42 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 470 1% 0402"
+			(at 185.42 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25117"
+			(at 185.42 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 185.42 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 185.42 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "b7fa7a94-754c-58d2-8305-2df111a40d10"))
+		(pin "2" (uuid "c6ef6854-71e8-5c9f-89ad-9f81a705adc6"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "R53") (unit 1))))
+	)
+	(global_label "SWDIO2"
+		(shape bidirectional)
+		(at 198.12 53.34 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "b1bcc461-943e-57e4-9890-a5f1a0ad4e4f")
+	)
+	(global_label "RST2_DRV"
+		(shape input)
+		(at 172.72 66.04 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "b8e0e415-1c6a-512b-ae8b-bd26ae90bf9f")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 185.42 66.04 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2b797a1f-b777-5245-ab12-1dcbda1e218f")
+		(property "Reference" "R54"
+			(at 185.42 63.5 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "470"
+			(at 185.42 68.58 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Bruto_Quattro:R_0402_1005Metric"
+			(at 185.42 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 185.42 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 470 1% 0402"
+			(at 185.42 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25117"
+			(at 185.42 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 185.42 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 185.42 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "43ca2bdb-9db1-5102-946a-2b9d73d70a71"))
+		(pin "2" (uuid "d4cd2f57-f6b0-55d3-8226-a38d9b483bbe"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "R54") (unit 1))))
+	)
+	(global_label "RUN2"
+		(shape bidirectional)
+		(at 198.12 66.04 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "50a9d051-22ef-5237-ac77-a1a0cdf1e88f")
+	)
+	(global_label "SWCLK3_DRV"
+		(shape input)
+		(at 289.56 40.64 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "16e081e4-4671-56c9-a44d-5ac2fea3d99d")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 302.26 40.64 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2001acb7-d5b8-5648-9992-b024f7806b82")
+		(property "Reference" "R55"
+			(at 302.26 38.1 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "470"
+			(at 302.26 43.18 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Bruto_Quattro:R_0402_1005Metric"
+			(at 302.26 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 302.26 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 470 1% 0402"
+			(at 302.26 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25117"
+			(at 302.26 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 302.26 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 302.26 40.64 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "35d2d60e-a66c-5bac-bce3-078bae8499e7"))
+		(pin "2" (uuid "84ac9b45-e451-5522-b035-67706dff093e"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "R55") (unit 1))))
+	)
+	(global_label "SWCLK3"
+		(shape bidirectional)
+		(at 314.96 40.64 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "1cfc41b8-6826-5ab8-a4f8-1dfd0e2c6206")
+	)
+	(global_label "SWDIO3_DRV"
+		(shape input)
+		(at 289.56 53.34 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "659282cf-c0f4-5870-b17f-f58a540d9527")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 302.26 53.34 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f938b20b-35cb-5ed4-9500-199943a70169")
+		(property "Reference" "R56"
+			(at 302.26 50.8 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "470"
+			(at 302.26 55.88 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Bruto_Quattro:R_0402_1005Metric"
+			(at 302.26 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 302.26 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 470 1% 0402"
+			(at 302.26 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25117"
+			(at 302.26 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 302.26 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 302.26 53.34 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "b5be6d81-57a7-567a-ab07-8c22a06edf47"))
+		(pin "2" (uuid "363876cf-6be1-5bf5-aac4-6c66e8de79b0"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "R56") (unit 1))))
+	)
+	(global_label "SWDIO3"
+		(shape bidirectional)
+		(at 314.96 53.34 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "e479a6a5-7c2a-5a02-9e1c-8a54d7bb90dd")
+	)
+	(global_label "RST3_DRV"
+		(shape input)
+		(at 289.56 66.04 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "ea18e9e5-3631-5fc6-afc5-50797c981adf")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 302.26 66.04 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "aa587c27-4e48-5832-aa45-60f5e7802714")
+		(property "Reference" "R57"
+			(at 302.26 63.5 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "470"
+			(at 302.26 68.58 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Bruto_Quattro:R_0402_1005Metric"
+			(at 302.26 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 302.26 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 470 1% 0402"
+			(at 302.26 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25117"
+			(at 302.26 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF4700TCE"
+			(at 302.26 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 302.26 66.04 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "76373e61-9119-5de4-8360-048db43fb45e"))
+		(pin "2" (uuid "3c7c9e05-4035-5773-8b17-47a7ee049256"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "R57") (unit 1))))
+	)
+	(global_label "RUN3"
+		(shape bidirectional)
+		(at 314.96 66.04 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "4f43c720-973e-5907-8681-eea7a9685829")
+	)
+	(text "Global reset: pulls every RUN low through one Schottky diode per chip (on the MCU sheets)"
+		(exclude_from_sim no)
+		(at 20.32 93.98 0)
+		(effects (font (size 2.5 2.5) (bold yes)) (justify left))
+		(uuid "2c049a78-8bd3-52d1-a05d-311f2d9e7fd4")
+	)
+	(global_label "nRESET"
+		(shape bidirectional)
+		(at 45.72 116.84 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "b7962864-f5f6-58a1-b5f3-8970c3e6055c")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 60.96 113.03 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4b4cb7af-cc1f-599a-82da-fbc4f46ef5ac")
+		(property "Reference" "R58"
+			(at 63.5 111.76 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 63.5 114.3 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:R_0402_1005Metric"
+			(at 60.96 113.03 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 60.96 113.03 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 10k 1% 0402"
+			(at 60.96 113.03 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25744"
+			(at 60.96 113.03 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 60.96 113.03 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 60.96 113.03 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "85abc409-b9eb-51ab-9d9b-b3ff2406002a"))
+		(pin "2" (uuid "1fe391ea-bf40-53b7-8fb6-d7afd8807c1c"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "R58") (unit 1))))
+	)
+	(symbol
+		(lib_id "Bruto_Quattro:3V3")
+		(at 60.96 109.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "442906cf-c34b-5573-9270-69d3e4cd5d7f")
+		(property "Reference" "#PWR1001"
+			(at 63.5 107.95 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "3V3"
+			(at 60.96 105.41 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 60.96 109.22 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 60.96 109.22 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 60.96 109.22 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "fbfd77bb-6c63-5d20-8f20-e49702fa5a27"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "#PWR1001") (unit 1))))
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 91.44 124.46 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6764e056-7879-5ac6-b494-995e8615258b")
+		(property "Reference" "SW1"
+			(at 95.25 123.19 90)
+			(effects (font (size 1.27 1.27)) (justify right))
+		)
+		(property "Value" "RESET"
+			(at 95.25 125.73 90)
+			(effects (font (size 1.27 1.27)) (justify right))
+		)
+		(property "Footprint" "Bruto_Quattro:SW_Push_1P1T_XKB_TS-1187A"
+			(at 91.44 124.46 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 91.44 124.46 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Tactile switch 5.1x5.1"
+			(at 91.44 124.46 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C318884"
+			(at 91.44 124.46 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "TS-1187A-B-A-B"
+			(at 91.44 124.46 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "XKB Connection"
+			(at 91.44 124.46 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "56b0505f-00be-5751-9559-3e6356b882b4"))
+		(pin "2" (uuid "dd5c009c-e969-56a2-84a1-854a3c148ae1"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "SW1") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 91.44 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "c9f91937-5d4f-5d91-a530-1021b4304d84")
+		(property "Reference" "#PWR1002"
+			(at 93.98 128.27 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 91.44 133.35 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 91.44 129.54 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 91.44 129.54 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 91.44 129.54 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "dc7ef2ca-03cf-515c-8985-2429e54a2e2a"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "#PWR1002") (unit 1))))
+	)
+	(text "Boot select"
+		(exclude_from_sim no)
+		(at 20.32 152.4 0)
+		(effects (font (size 2.5 2.5) (bold yes)) (justify left))
+		(uuid "03246af9-9a0d-5838-9151-3e2d0d5eb632")
+	)
+	(global_label "BOOTSEL0"
+		(shape bidirectional)
+		(at 45.72 170.18 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "3b31854d-9b0c-5020-922d-1cbac46fc0a3")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 55.88 170.18 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a7410393-84d2-5742-b4f6-9debced776bb")
+		(property "Reference" "R59"
+			(at 55.88 167.64 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "1k"
+			(at 55.88 172.72 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Bruto_Quattro:R_0402_1005Metric"
+			(at 55.88 170.18 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 55.88 170.18 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 1k 1% 0402"
+			(at 55.88 170.18 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C11702"
+			(at 55.88 170.18 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 55.88 170.18 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 55.88 170.18 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "b22849fe-ff9a-5572-8f24-a5bf559e8e20"))
+		(pin "2" (uuid "df3897dc-c8f8-5551-9fca-0162fc35d6db"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "R59") (unit 1))))
+	)
+	(label "BOOT_BTN"
+		(at 63.5 170.18 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "226a18d4-b42c-5bc1-82a4-4e559f2cd10d")
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 91.44 177.8 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0cf09f31-e750-59cb-831e-b4adda5ab211")
+		(property "Reference" "SW2"
+			(at 95.25 176.53 90)
+			(effects (font (size 1.27 1.27)) (justify right))
+		)
+		(property "Value" "BOOT"
+			(at 95.25 179.07 90)
+			(effects (font (size 1.27 1.27)) (justify right))
+		)
+		(property "Footprint" "Bruto_Quattro:SW_Push_1P1T_XKB_TS-1187A"
+			(at 91.44 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 91.44 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Tactile switch 5.1x5.1"
+			(at 91.44 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C318884"
+			(at 91.44 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "TS-1187A-B-A-B"
+			(at 91.44 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "XKB Connection"
+			(at 91.44 177.8 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "a8f6f83b-128c-5147-826a-377fcba96998"))
+		(pin "2" (uuid "056217c1-7003-5617-90b6-ae5f5ecbaf79"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "SW2") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 91.44 182.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "a3f7c95b-4aa1-52c4-8f6d-7d476a3cd1fb")
+		(property "Reference" "#PWR1003"
+			(at 93.98 181.61 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 91.44 186.69 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 91.44 182.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 91.44 182.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 91.44 182.88 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "f74f8380-ce0e-5543-b906-72f69e9088c1"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "#PWR1003") (unit 1))))
+	)
+	(text "Chips 1 to 3: test pad only. Short to GND during reset for USB boot."
+		(exclude_from_sim no)
+		(at 152.4 154.94 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "2f07c591-40e1-55ad-9977-9fdc7e4aaed8")
+	)
+	(global_label "BOOTSEL1"
+		(shape bidirectional)
+		(at 170.18 170.18 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "6de0e2aa-bc20-5985-a797-ed03b78409a8")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 180.34 170.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "6e2b588f-c82b-5744-b1a9-704e201669ba")
+		(property "Reference" "TP26"
+			(at 182.88 166.37 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "BOOTSEL1"
+			(at 182.88 168.91 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:TestPoint_Pad_D1.0mm"
+			(at 180.34 170.18 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 180.34 170.18 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 180.34 170.18 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "2a8d878d-c417-5969-833d-96b9fe2ae318"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "TP26") (unit 1))))
+	)
+	(global_label "BOOTSEL2"
+		(shape bidirectional)
+		(at 226.06 170.18 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "7e49562a-b648-5676-8883-6b625a584a9d")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 236.22 170.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "b56809c9-dbce-5ab0-b07e-c086e058aeb4")
+		(property "Reference" "TP27"
+			(at 238.76 166.37 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "BOOTSEL2"
+			(at 238.76 168.91 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:TestPoint_Pad_D1.0mm"
+			(at 236.22 170.18 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 236.22 170.18 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 236.22 170.18 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "919f85f1-825f-5b33-9eb5-2f4ed8141cc1"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "TP27") (unit 1))))
+	)
+	(global_label "BOOTSEL3"
+		(shape bidirectional)
+		(at 281.94 170.18 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "af421d9a-af35-51a0-b1aa-8b9051fbcabc")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 292.1 170.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "b01c2240-3c37-5987-9bab-d607db35dc49")
+		(property "Reference" "TP28"
+			(at 294.64 166.37 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "BOOTSEL3"
+			(at 294.64 168.91 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:TestPoint_Pad_D1.0mm"
+			(at 292.1 170.18 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 292.1 170.18 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 292.1 170.18 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "ec2b6eb4-b0ae-5324-8ba0-b1abc38181e7"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "TP28") (unit 1))))
+	)
+	(text "Spare GPIO of chip 1 on test pads"
+		(exclude_from_sim no)
+		(at 20.32 208.28 0)
+		(effects (font (size 2.5 2.5) (bold yes)) (justify left))
+		(uuid "63658f20-8a24-555c-85ac-971ccecc5e45")
+	)
+	(global_label "SP1_10"
+		(shape bidirectional)
+		(at 50.8 228.6 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "35fd412c-02d8-5379-99d5-49a30ffdc522")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 60.96 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "4db42ec2-1cd2-5227-92bc-54320f20988e")
+		(property "Reference" "TP29"
+			(at 63.5 224.79 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SP1_10"
+			(at 63.5 227.33 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:TestPoint_Pad_D1.0mm"
+			(at 60.96 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 60.96 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 60.96 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "45d95adc-8906-5b5b-ac15-f814d145d151"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "TP29") (unit 1))))
+	)
+	(global_label "SP1_36"
+		(shape bidirectional)
+		(at 111.76 228.6 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "1f1e7bb5-c093-5709-991a-57f3de532701")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 121.92 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "c961f9d6-273e-5e66-bda4-23954aecbab1")
+		(property "Reference" "TP30"
+			(at 124.46 224.79 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SP1_36"
+			(at 124.46 227.33 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:TestPoint_Pad_D1.0mm"
+			(at 121.92 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 121.92 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 121.92 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "1fde76a3-8e6e-5500-8735-3ff7be4ff51d"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "TP30") (unit 1))))
+	)
+	(global_label "SP1_37"
+		(shape bidirectional)
+		(at 172.72 228.6 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "a948cebb-8d5a-5b32-883f-399a7edc0620")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 182.88 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "84459e53-e5aa-576b-9c6f-7d70c92269ae")
+		(property "Reference" "TP31"
+			(at 185.42 224.79 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SP1_37"
+			(at 185.42 227.33 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:TestPoint_Pad_D1.0mm"
+			(at 182.88 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 182.88 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 182.88 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "ac0f3396-8139-58b9-8fc8-966156c6c229"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "TP31") (unit 1))))
+	)
+	(global_label "SP1_38"
+		(shape bidirectional)
+		(at 233.68 228.6 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "e937964a-8ccf-5a3a-991e-c1bc1ed71a2c")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 243.84 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "c7cc5fb7-caaa-5faa-bafa-dc8cb60c19ed")
+		(property "Reference" "TP32"
+			(at 246.38 224.79 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SP1_38"
+			(at 246.38 227.33 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:TestPoint_Pad_D1.0mm"
+			(at 243.84 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 243.84 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 243.84 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "dde79e7d-f190-56db-ad82-7e8967c2a3aa"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "TP32") (unit 1))))
+	)
+	(global_label "SP1_39"
+		(shape bidirectional)
+		(at 294.64 228.6 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "b5c3d89d-da26-570f-aaac-588f202606ad")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 304.8 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "e6b422a8-8d77-5cb1-8eff-0e73a181a808")
+		(property "Reference" "TP33"
+			(at 307.34 224.79 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SP1_39"
+			(at 307.34 227.33 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:TestPoint_Pad_D1.0mm"
+			(at 304.8 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 304.8 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 304.8 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "d77de305-ba17-5f9b-882b-0428046a428b"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "TP33") (unit 1))))
+	)
+	(global_label "SP1_40"
+		(shape bidirectional)
+		(at 355.6 228.6 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "dd778e92-ccbb-5fb9-9663-47ca00246a81")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 365.76 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "d5c9b746-afbf-5d55-bea3-c8b54988a080")
+		(property "Reference" "TP34"
+			(at 368.3 224.79 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SP1_40"
+			(at 368.3 227.33 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:TestPoint_Pad_D1.0mm"
+			(at 365.76 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 365.76 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 365.76 228.6 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "b1d6dfad-02b2-5d77-b585-d9270da0efdc"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "TP34") (unit 1))))
+	)
+	(global_label "SP1_41"
+		(shape bidirectional)
+		(at 50.8 248.92 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "01d973cd-0651-5df0-b9dd-98e54f982955")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 60.96 248.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "239e3812-dbbb-5bcc-bd4b-9e35b033d0fb")
+		(property "Reference" "TP35"
+			(at 63.5 245.11 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SP1_41"
+			(at 63.5 247.65 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:TestPoint_Pad_D1.0mm"
+			(at 60.96 248.92 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 60.96 248.92 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 60.96 248.92 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "df3c9396-420e-586e-805c-30ba9b869c99"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "TP35") (unit 1))))
+	)
+	(global_label "SP1_42"
+		(shape bidirectional)
+		(at 111.76 248.92 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "41163b63-1fe3-58ee-b2e8-7096a1addf18")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 121.92 248.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "c6595081-3655-569e-a061-9ce549d788be")
+		(property "Reference" "TP36"
+			(at 124.46 245.11 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SP1_42"
+			(at 124.46 247.65 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:TestPoint_Pad_D1.0mm"
+			(at 121.92 248.92 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 121.92 248.92 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 121.92 248.92 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "21bb75c0-6b51-5ace-b0d5-e2f3664fe172"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "TP36") (unit 1))))
+	)
+	(global_label "SP1_43"
+		(shape bidirectional)
+		(at 172.72 248.92 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "a619d197-b8cb-59df-a7ea-f8ea2de2b923")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 182.88 248.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "ac178a6d-ccf6-5c3c-b97d-579c408ee6db")
+		(property "Reference" "TP37"
+			(at 185.42 245.11 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SP1_43"
+			(at 185.42 247.65 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:TestPoint_Pad_D1.0mm"
+			(at 182.88 248.92 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 182.88 248.92 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 182.88 248.92 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "0f154910-1679-535f-8fb0-da5990959328"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "TP37") (unit 1))))
+	)
+	(global_label "SP1_44"
+		(shape bidirectional)
+		(at 233.68 248.92 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "0bcdfd02-7519-5adc-a1e4-2e373976d1c6")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 243.84 248.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "e0f7acb7-f04e-5c31-a865-62a1c7215fd8")
+		(property "Reference" "TP38"
+			(at 246.38 245.11 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SP1_44"
+			(at 246.38 247.65 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:TestPoint_Pad_D1.0mm"
+			(at 243.84 248.92 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 243.84 248.92 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 243.84 248.92 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "f61d2917-2440-50d2-a5cf-f6357be3a7ce"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "TP38") (unit 1))))
+	)
+	(global_label "SP1_45"
+		(shape bidirectional)
+		(at 294.64 248.92 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "b7074b94-9bf0-55c1-836c-e8a9a9ac1929")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 304.8 248.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "cba2b81e-77cc-509a-8514-73dfce7fcccd")
+		(property "Reference" "TP39"
+			(at 307.34 245.11 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SP1_45"
+			(at 307.34 247.65 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:TestPoint_Pad_D1.0mm"
+			(at 304.8 248.92 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 304.8 248.92 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 304.8 248.92 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "0f7a716e-a0b2-51c3-8545-3bb27a2e593a"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/cd96b73b-dba9-5559-9b38-a08df2989148" (reference "TP39") (unit 1))))
+	)
+	(junction (at 60.96 116.84) (diameter 0) (color 0 0 0 0) (uuid "93a31ee1-25e0-50c9-9aa0-ab7c10c6de34"))
+	(wire (pts (xy 55.88 40.64) (xy 64.77 40.64)) (stroke (width 0) (type default)) (uuid "e8a3cf4f-e454-5fc4-bca7-a7138ce2856b"))
+	(wire (pts (xy 72.39 40.64) (xy 81.28 40.64)) (stroke (width 0) (type default)) (uuid "8d136082-ba0d-5888-8f24-7f7aa689c834"))
+	(wire (pts (xy 55.88 53.34) (xy 64.77 53.34)) (stroke (width 0) (type default)) (uuid "d9c0ac78-9cfa-5ced-b664-f38cf43dde64"))
+	(wire (pts (xy 72.39 53.34) (xy 81.28 53.34)) (stroke (width 0) (type default)) (uuid "b835e9fd-5416-591d-8bce-0b3a83dc2716"))
+	(wire (pts (xy 55.88 66.04) (xy 64.77 66.04)) (stroke (width 0) (type default)) (uuid "12921399-8e17-5bf3-a447-291205049640"))
+	(wire (pts (xy 72.39 66.04) (xy 81.28 66.04)) (stroke (width 0) (type default)) (uuid "98a15212-2ca0-5694-9601-55962f49cda7"))
+	(wire (pts (xy 172.72 40.64) (xy 181.61 40.64)) (stroke (width 0) (type default)) (uuid "911e3d85-5253-5fdb-ac59-129b9fed136d"))
+	(wire (pts (xy 189.23 40.64) (xy 198.12 40.64)) (stroke (width 0) (type default)) (uuid "c7d667fa-7891-524b-98c5-ca3cb1257e09"))
+	(wire (pts (xy 172.72 53.34) (xy 181.61 53.34)) (stroke (width 0) (type default)) (uuid "7664a367-0956-5a84-a25c-2b89c6c12343"))
+	(wire (pts (xy 189.23 53.34) (xy 198.12 53.34)) (stroke (width 0) (type default)) (uuid "62819c45-4c4b-57a8-86c1-7d95549d8250"))
+	(wire (pts (xy 172.72 66.04) (xy 181.61 66.04)) (stroke (width 0) (type default)) (uuid "dbf9bb12-3b37-53f0-a81c-e279038c62bd"))
+	(wire (pts (xy 189.23 66.04) (xy 198.12 66.04)) (stroke (width 0) (type default)) (uuid "c4c112e0-d0f4-54ce-a608-4b4210194969"))
+	(wire (pts (xy 289.56 40.64) (xy 298.45 40.64)) (stroke (width 0) (type default)) (uuid "4aae1a2e-d631-52c9-ac3a-c203d795e6c5"))
+	(wire (pts (xy 306.07 40.64) (xy 314.96 40.64)) (stroke (width 0) (type default)) (uuid "45a8d1da-b45d-5d9c-b6d5-1c4782e0ca7a"))
+	(wire (pts (xy 289.56 53.34) (xy 298.45 53.34)) (stroke (width 0) (type default)) (uuid "c6c87536-9106-579d-989a-cb3e2f866898"))
+	(wire (pts (xy 306.07 53.34) (xy 314.96 53.34)) (stroke (width 0) (type default)) (uuid "bdf84614-ad90-5bc5-9392-bf2d62fba968"))
+	(wire (pts (xy 289.56 66.04) (xy 298.45 66.04)) (stroke (width 0) (type default)) (uuid "680cb96d-09bc-57c7-93a6-1cdd91458c89"))
+	(wire (pts (xy 306.07 66.04) (xy 314.96 66.04)) (stroke (width 0) (type default)) (uuid "b2e8aac1-77ac-58a5-b9cc-ff9f93b63a6c"))
+	(wire (pts (xy 45.72 116.84) (xy 91.44 116.84)) (stroke (width 0) (type default)) (uuid "3119f19a-cf61-5c37-b875-31eb918c98a2"))
+	(wire (pts (xy 91.44 116.84) (xy 91.44 119.38)) (stroke (width 0) (type default)) (uuid "cd3060e7-a731-5100-870e-6771d7523174"))
+	(wire (pts (xy 45.72 170.18) (xy 52.07 170.18)) (stroke (width 0) (type default)) (uuid "5a845551-938e-578f-8274-42c81ab78d4f"))
+	(wire (pts (xy 59.69 170.18) (xy 91.44 170.18)) (stroke (width 0) (type default)) (uuid "50cef266-6c68-52f1-af9d-6f15c5f72068"))
+	(wire (pts (xy 91.44 170.18) (xy 91.44 172.72)) (stroke (width 0) (type default)) (uuid "bd31cf44-ecdc-5963-bb06-8b4d0685f414"))
+	(wire (pts (xy 170.18 170.18) (xy 180.34 170.18)) (stroke (width 0) (type default)) (uuid "52be0663-ed71-5083-a578-b247d5cb8c38"))
+	(wire (pts (xy 226.06 170.18) (xy 236.22 170.18)) (stroke (width 0) (type default)) (uuid "446f6245-2f91-587d-b86d-02cead42e011"))
+	(wire (pts (xy 281.94 170.18) (xy 292.1 170.18)) (stroke (width 0) (type default)) (uuid "ade7756d-b9d6-5dc2-80e8-7c1556435cb4"))
+	(wire (pts (xy 50.8 228.6) (xy 60.96 228.6)) (stroke (width 0) (type default)) (uuid "38f41496-0d5d-5507-83b5-de3a4da640f0"))
+	(wire (pts (xy 111.76 228.6) (xy 121.92 228.6)) (stroke (width 0) (type default)) (uuid "4291f77d-0e7b-56f7-90a7-985171d93dea"))
+	(wire (pts (xy 172.72 228.6) (xy 182.88 228.6)) (stroke (width 0) (type default)) (uuid "60a5f4c1-b733-5ea7-bfee-870c44fd289b"))
+	(wire (pts (xy 233.68 228.6) (xy 243.84 228.6)) (stroke (width 0) (type default)) (uuid "79bf8716-c3d3-5bac-a0a3-e55babb5966e"))
+	(wire (pts (xy 294.64 228.6) (xy 304.8 228.6)) (stroke (width 0) (type default)) (uuid "94f76d2e-035c-5ebd-b135-d465e1ad63bb"))
+	(wire (pts (xy 355.6 228.6) (xy 365.76 228.6)) (stroke (width 0) (type default)) (uuid "b4487d37-cabd-50bc-aeb8-695e1d081f53"))
+	(wire (pts (xy 50.8 248.92) (xy 60.96 248.92)) (stroke (width 0) (type default)) (uuid "faf0ae6d-a580-5305-bc6c-6953209fa4dd"))
+	(wire (pts (xy 111.76 248.92) (xy 121.92 248.92)) (stroke (width 0) (type default)) (uuid "11e2211d-f0af-58d9-89a9-2a17f3441561"))
+	(wire (pts (xy 172.72 248.92) (xy 182.88 248.92)) (stroke (width 0) (type default)) (uuid "77cf5213-43ca-552f-89fc-80c8ff87bc4c"))
+	(wire (pts (xy 233.68 248.92) (xy 243.84 248.92)) (stroke (width 0) (type default)) (uuid "7d3f04b8-f210-5166-a58d-faa0a83facc2"))
+	(wire (pts (xy 294.64 248.92) (xy 304.8 248.92)) (stroke (width 0) (type default)) (uuid "45ba43ea-ba49-52bb-9a22-79aa42ef3ee5"))
+	(embedded_fonts no)
+)

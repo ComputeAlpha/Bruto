@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Bruto_Quattro")(type "KiCad")(uri "${KIPRJMOD}/libraries/Bruto_Quattro.kicad_sym")(options "")(descr "Parts used on the board"))
+  (lib (name "LCSC")(type "KiCad")(uri "${KIPRJMOD}/libraries/LCSC.kicad_sym")(options "")(descr "Unmodified LCSC/EasyEDA originals, reference only"))
+)

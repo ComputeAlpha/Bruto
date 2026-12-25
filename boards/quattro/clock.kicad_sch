@@ -1,0 +1,1548 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "24691b36-5291-5133-908d-107a18deaa80")
+	(paper "A4")
+	(title_block
+		(title "Bruto-Quattro: shared 12 MHz clock")
+		(date "2026-12-24")
+		(rev "0.1")
+		(comment 1 "4 x RP2354B, Arduino Mega form factor, 3.3 V logic only")
+	)
+	(lib_symbols
+		(symbol "Oscillator:SG-210STF"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Y"
+				(at -5.08 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SG-210STF"
+				(at 1.27 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Oscillator:Oscillator_SMD_SeikoEpson_SG210-4Pin_2.5x2.0mm"
+				(at 11.43 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://support.epson.biz/td/api/doc_check.php?mode=dl&lang=en&Parts=SG-210STF"
+				(at -2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "CMOS Crystal Oscillator SPXO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Crystal Clock Oscillator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Oscillator*SMD*SeikoEpson*SG210*2.5x2.0mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SG-210STF_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -0.635) (xy -1.27 -0.635) (xy -1.27 0.635) (xy -0.635 0.635) (xy -0.635 -0.635) (xy 0 -0.635)
+						(xy 0 0.635) (xy 0.635 0.635) (xy 0.635 -0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SG-210STF_1_1"
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "~{ST}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "Vcc"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Bruto_Quattro:3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Bruto_Quattro:LMK1C1104PWR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 15.24 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "LMK1C1104PWR"
+				(at 0 12.70 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" ""
+				(at 0 0.00 0)
+				(hide yes) (effects (font (size 1.27 1.27)))
+			)
+			(property "Datasheet" ""
+				(at 0 0.00 0)
+				(hide yes) (effects (font (size 1.27 1.27)))
+			)
+			(property "Description" "1:4 LVCMOS clock fan-out buffer, TSSOP-8"
+				(at 0 0.00 0)
+				(hide yes) (effects (font (size 1.27 1.27)))
+			)
+			(symbol "LMK1C1104PWR_0_1"
+				(rectangle (start -7.62 10.16) (end 7.62 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+			)
+			(symbol "LMK1C1104PWR_1_1"
+				(pin input line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "CLKIN" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "1G" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+				(pin output line
+					(at 10.16 7.62 180)
+					(length 2.54)
+					(name "Y0" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+				(pin output line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "Y1" (effects (font (size 1.27 1.27))))
+					(number "8" (effects (font (size 1.27 1.27))))
+				)
+				(pin output line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "Y2" (effects (font (size 1.27 1.27))))
+					(number "5" (effects (font (size 1.27 1.27))))
+				)
+				(pin output line
+					(at 10.16 -7.62 180)
+					(length 2.54)
+					(name "Y3" (effects (font (size 1.27 1.27))))
+					(number "7" (effects (font (size 1.27 1.27))))
+				)
+				(pin power_in line
+					(at 0.00 12.70 270)
+					(length 2.54)
+					(name "VDD" (effects (font (size 1.27 1.27))))
+					(number "6" (effects (font (size 1.27 1.27))))
+				)
+				(pin power_in line
+					(at 0.00 -12.70 90)
+					(length 2.54)
+					(name "GND" (effects (font (size 1.27 1.27))))
+					(number "4" (effects (font (size 1.27 1.27))))
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "One 12 MHz oscillator, 1:4 buffer, point-to-point to each XIN"
+		(exclude_from_sim no)
+		(at 20.32 17.78 0)
+		(effects (font (size 2.5 2.5) (bold yes)) (justify left))
+		(uuid "e4179e45-f209-500b-a9f5-01ab1bd76339")
+	)
+	(symbol
+		(lib_id "Oscillator:SG-210STF")
+		(at 71.12 83.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "26b61293-6e71-593e-b37d-0bcaba38d96b")
+		(property "Reference" "Y1"
+			(at 76.2 72.39 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "12MHz CMOS"
+			(at 76.2 74.422 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
+			(at 71.12 83.82 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 71.12 83.82 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "12MHz CMOS oscillator, 1.8-3.3V, +/-20ppm"
+			(at 71.12 83.82 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C5280582"
+			(at 71.12 83.82 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "OT2EL89CJI-111YLC-12M"
+			(at 71.12 83.82 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "YXC"
+			(at 71.12 83.82 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "13c40e09-79c1-51ed-80f3-8b1134d83b25"))
+		(pin "2" (uuid "1984b838-68f7-53d8-b7ed-9239cb3983de"))
+		(pin "3" (uuid "28c311c7-5e58-54f9-9e0b-aa9ec74ddef2"))
+		(pin "4" (uuid "011e8890-fd74-5c93-9672-144cfacc1b1a"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/e90ec68a-ac68-5819-9bb5-02a0c9a3d214" (reference "Y1") (unit 1))))
+	)
+	(symbol
+		(lib_id "Bruto_Quattro:3V3")
+		(at 71.12 68.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "d39d4781-ad69-594b-9c81-373225cd3708")
+		(property "Reference" "#PWR801"
+			(at 73.66 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "3V3"
+			(at 71.12 64.77 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 71.12 68.58 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 71.12 68.58 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 71.12 68.58 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "4a1fde8a-1539-5def-968a-9feefa8eee0b"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/e90ec68a-ac68-5819-9bb5-02a0c9a3d214" (reference "#PWR801") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 48.26 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9645344e-e703-5bb8-878e-b337239a92d9")
+		(property "Reference" "C15"
+			(at 50.8 73.66 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100n"
+			(at 50.8 76.2 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:C_0402_1005Metric"
+			(at 48.26 74.93 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 48.26 74.93 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "100nF 16V X7R 0402"
+			(at 48.26 74.93 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C1525"
+			(at 48.26 74.93 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 48.26 74.93 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 48.26 74.93 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "91cab423-8ac9-5ada-99c1-b48765b63073"))
+		(pin "2" (uuid "61541075-d831-58f8-9d37-7f79e1c6662d"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/e90ec68a-ac68-5819-9bb5-02a0c9a3d214" (reference "C15") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 48.26 78.74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "a94ce336-1fb6-57e5-85ee-a7695ae8a54f")
+		(property "Reference" "#PWR802"
+			(at 50.8 77.47 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 48.26 82.55 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 48.26 78.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 48.26 78.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 48.26 78.74 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "d7e918a6-82e2-5b1d-8559-ee6e912fe74a"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/e90ec68a-ac68-5819-9bb5-02a0c9a3d214" (reference "#PWR802") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 71.12 91.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "031d473c-af03-5647-a61f-984c8aae01a4")
+		(property "Reference" "#PWR803"
+			(at 73.66 90.17 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 71.12 95.25 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 71.12 91.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 71.12 91.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 71.12 91.44 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "4d1b5a3f-8362-50f9-bac3-0939131e2464"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/e90ec68a-ac68-5819-9bb5-02a0c9a3d214" (reference "#PWR803") (unit 1))))
+	)
+	(label "CLK12"
+		(at 83.82 83.82 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "19d06080-b34a-5f56-a49b-502cad79f4a8")
+	)
+	(symbol
+		(lib_id "Bruto_Quattro:LMK1C1104PWR")
+		(at 127 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "937eaadf-be95-5586-b1f4-70897858b90a")
+		(property "Reference" "U5"
+			(at 135.89 97.79 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "LMK1C1104PWR"
+			(at 135.89 100.33 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:TSSOP-8_4.4x3mm_P0.65mm"
+			(at 127 86.36 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmk1c1104.pdf"
+			(at 127 86.36 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "1:4 LVCMOS clock buffer"
+			(at 127 86.36 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C1855734"
+			(at 127 86.36 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "LMK1C1104PWR"
+			(at 127 86.36 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 127 86.36 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "47022f4f-d321-5699-94ff-3c232b8eeac5"))
+		(pin "2" (uuid "3d1bbdcb-9676-582b-aaef-a595eb7ffbb3"))
+		(pin "3" (uuid "a2b12795-def5-537a-b052-14cbd2010334"))
+		(pin "4" (uuid "422a63d9-2343-5543-bdad-db9c69fc1490"))
+		(pin "5" (uuid "edc10fb0-bc9e-534e-9e1e-d525a74f8c3a"))
+		(pin "6" (uuid "741ae074-379c-50a7-8a5a-d58ce673b1cf"))
+		(pin "7" (uuid "314df2f2-e851-5c6a-95f0-933dbbc65ea8"))
+		(pin "8" (uuid "61a39371-b8a7-5510-b077-5166debf849a"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/e90ec68a-ac68-5819-9bb5-02a0c9a3d214" (reference "U5") (unit 1))))
+	)
+	(symbol
+		(lib_id "Bruto_Quattro:3V3")
+		(at 127 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "532bd9cb-45a4-564a-be3d-fc529fa8ec94")
+		(property "Reference" "#PWR804"
+			(at 129.54 62.23 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "3V3"
+			(at 127 59.69 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 127 63.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 127 63.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 127 63.5 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "38e70b0d-1972-5027-8aef-dfaa4da7f8b1"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/e90ec68a-ac68-5819-9bb5-02a0c9a3d214" (reference "#PWR804") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 144.78 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1d462aa8-b009-5a6f-8334-55b254af04ce")
+		(property "Reference" "C16"
+			(at 147.32 66.04 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100n"
+			(at 147.32 68.58 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Bruto_Quattro:C_0402_1005Metric"
+			(at 144.78 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 144.78 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "100nF 16V X7R 0402"
+			(at 144.78 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C1525"
+			(at 144.78 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 144.78 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 144.78 67.31 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "a53a4d3d-d30c-5066-9239-b3999a160955"))
+		(pin "2" (uuid "4cf6e71f-30a8-54c6-b268-8eec96c02ce9"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/e90ec68a-ac68-5819-9bb5-02a0c9a3d214" (reference "C16") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 144.78 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "81123e9f-7886-5df8-8fd5-f899673f3dfb")
+		(property "Reference" "#PWR805"
+			(at 147.32 69.85 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 144.78 74.93 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 144.78 71.12 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 144.78 71.12 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 144.78 71.12 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "278ce0e2-4ff3-549b-a67a-a634763f8d0c"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/e90ec68a-ac68-5819-9bb5-02a0c9a3d214" (reference "#PWR805") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 127 99.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "94bcff7e-f5bb-5141-b9a6-afec5c1db5e9")
+		(property "Reference" "#PWR806"
+			(at 129.54 97.79 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 127 102.87 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 127 99.06 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 127 99.06 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 127 99.06 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "44de734b-eba9-528c-addf-bee450ddad5d"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/e90ec68a-ac68-5819-9bb5-02a0c9a3d214" (reference "#PWR806") (unit 1))))
+	)
+	(label "CLK_Y0"
+		(at 153.67 71.12 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "112a59b4-faf5-578d-8d2d-06164592cded")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 168.91 71.12 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2095f884-96c2-5278-8477-c6d3bc740804")
+		(property "Reference" "R16"
+			(at 168.91 68.58 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "33"
+			(at 168.91 73.66 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Bruto_Quattro:R_0402_1005Metric"
+			(at 168.91 71.12 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 168.91 71.12 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 33 1% 0402"
+			(at 168.91 71.12 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25105"
+			(at 168.91 71.12 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 168.91 71.12 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 168.91 71.12 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "52e509ce-4e82-52db-8d60-29e02e96fa27"))
+		(pin "2" (uuid "6ae41b2a-7635-5121-be2d-cb14d807406a"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/e90ec68a-ac68-5819-9bb5-02a0c9a3d214" (reference "R16") (unit 1))))
+	)
+	(global_label "XIN0"
+		(shape output)
+		(at 180.34 71.12 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "1db85e1c-63b9-57d7-b8cc-9240f40d1ce5")
+	)
+	(label "CLK_Y1"
+		(at 153.67 81.28 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "3308ea62-2f4f-5bfc-a322-015108cdd0de")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 168.91 81.28 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f25b2e51-2abe-5dcf-8efa-64e6f6c863b0")
+		(property "Reference" "R17"
+			(at 168.91 78.74 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "33"
+			(at 168.91 83.82 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Bruto_Quattro:R_0402_1005Metric"
+			(at 168.91 81.28 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 168.91 81.28 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 33 1% 0402"
+			(at 168.91 81.28 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25105"
+			(at 168.91 81.28 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 168.91 81.28 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 168.91 81.28 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "385a439f-b85b-5925-a1dc-504563361030"))
+		(pin "2" (uuid "4ebf56e8-73dd-5bb8-a770-04cd1b7ce567"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/e90ec68a-ac68-5819-9bb5-02a0c9a3d214" (reference "R17") (unit 1))))
+	)
+	(global_label "XIN1"
+		(shape output)
+		(at 180.34 81.28 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "77f93b62-4b87-5440-920d-e5a6cb8f7fb5")
+	)
+	(label "CLK_Y2"
+		(at 153.67 91.44 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "6f198ea9-a49c-5085-b762-9453332d35d6")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 168.91 91.44 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7750469f-7b53-5006-b2c2-d2c0142217e8")
+		(property "Reference" "R18"
+			(at 168.91 88.9 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "33"
+			(at 168.91 93.98 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Bruto_Quattro:R_0402_1005Metric"
+			(at 168.91 91.44 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 168.91 91.44 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 33 1% 0402"
+			(at 168.91 91.44 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25105"
+			(at 168.91 91.44 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 168.91 91.44 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 168.91 91.44 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "b72abe50-24a8-5da4-bc01-fd1536c4a398"))
+		(pin "2" (uuid "eca66daf-eafd-533d-aceb-b12be4dd7735"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/e90ec68a-ac68-5819-9bb5-02a0c9a3d214" (reference "R18") (unit 1))))
+	)
+	(global_label "XIN2"
+		(shape output)
+		(at 180.34 91.44 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "62618554-490a-5b51-8ee0-7562dd9a6998")
+	)
+	(label "CLK_Y3"
+		(at 153.67 101.6 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "e6705d3c-6f65-5450-b571-24c59a0526b9")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 168.91 101.6 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "62d605c3-fd1a-5037-a196-892cfacf3acf")
+		(property "Reference" "R19"
+			(at 168.91 99.06 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "33"
+			(at 168.91 104.14 90)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Bruto_Quattro:R_0402_1005Metric"
+			(at 168.91 101.6 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 168.91 101.6 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Resistor 33 1% 0402"
+			(at 168.91 101.6 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "LCSC" "C25105"
+			(at 168.91 101.6 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 168.91 101.6 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 168.91 101.6 90)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "f872d82a-520a-5130-a0ec-19eda1b38730"))
+		(pin "2" (uuid "940bc93d-c84f-509b-8517-9f688b816b7b"))
+		(instances (project "quattro" (path "/377335bf-94c0-46ea-9645-e9a957fac774/e90ec68a-ac68-5819-9bb5-02a0c9a3d214" (reference "R19") (unit 1))))
+	)
+	(global_label "XIN3"
+		(shape output)
+		(at 180.34 101.6 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "5ffbc407-b192-522c-9417-e65f24606108")
+	)
+	(text "RP2350: XIN accepts a square wave at IOVDD level (VIH 0.65 x IOVDD), XOUT open.\nThe buffer has about 50 ohm output impedance, so R16-R19 can be reworked to 0 ohm\nif the edges at XIN look slow." (exclude_from_sim no) (at 20.32 121.92 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "472e70a9-1b22-59ba-ab55-02fe9d950e13"))
+	(junction (at 55.88 71.12) (diameter 0) (color 0 0 0 0) (uuid "1dc2caed-8a4e-5ec0-94eb-e13b529a2723"))
+	(junction (at 71.12 71.12) (diameter 0) (color 0 0 0 0) (uuid "2fa4edea-c640-57cb-aee2-e3bcc6922134"))
+	(junction (at 127 63.5) (diameter 0) (color 0 0 0 0) (uuid "feac9af7-0208-586a-a3bc-a00766fabf6c"))
+	(wire (pts (xy 71.12 68.58) (xy 71.12 76.2)) (stroke (width 0) (type default)) (uuid "1b8f8f9d-5141-5879-a102-92930429550f"))
+	(wire (pts (xy 71.12 71.12) (xy 48.26 71.12)) (stroke (width 0) (type default)) (uuid "fb57cccb-5efe-59ef-8fbb-d267a59f1ba7"))
+	(wire (pts (xy 55.88 71.12) (xy 55.88 83.82)) (stroke (width 0) (type default)) (uuid "1df55d28-e44f-5499-8091-b6addbc96e4f"))
+	(wire (pts (xy 55.88 83.82) (xy 63.5 83.82)) (stroke (width 0) (type default)) (uuid "dd1a3a90-b18d-5aed-84c7-7b33dfa0b4a2"))
+	(wire (pts (xy 78.74 83.82) (xy 116.84 83.82)) (stroke (width 0) (type default)) (uuid "e15eec63-7d6d-5674-8976-1777fb33db92"))
+	(wire (pts (xy 116.84 88.9) (xy 109.22 88.9)) (stroke (width 0) (type default)) (uuid "c1f103f7-6bf1-5c80-ba97-74108b5233a2"))
+	(wire (pts (xy 109.22 88.9) (xy 109.22 63.5)) (stroke (width 0) (type default)) (uuid "a88a2fc9-3a34-5c6b-895a-ac8599cbf748"))
+	(wire (pts (xy 109.22 63.5) (xy 144.78 63.5)) (stroke (width 0) (type default)) (uuid "d08562aa-76c1-51bd-bb23-b2ab7dd846d4"))
+	(wire (pts (xy 127 63.5) (xy 127 73.66)) (stroke (width 0) (type default)) (uuid "33f7224a-3073-5559-89e8-d173100af126"))
+	(wire (pts (xy 137.16 78.74) (xy 149.86 78.74)) (stroke (width 0) (type default)) (uuid "6132bb0c-8c6b-52bd-ada6-e97f90b0373f"))
+	(wire (pts (xy 149.86 78.74) (xy 149.86 71.12)) (stroke (width 0) (type default)) (uuid "91045787-6c2b-57f7-b101-eaad35f6ba8e"))
+	(wire (pts (xy 149.86 71.12) (xy 165.1 71.12)) (stroke (width 0) (type default)) (uuid "f9305941-149a-5bf8-a79b-1ecf541832cf"))
+	(wire (pts (xy 172.72 71.12) (xy 180.34 71.12)) (stroke (width 0) (type default)) (uuid "ea25a31b-bb0d-5949-95cf-30a6e38f01c0"))
+	(wire (pts (xy 137.16 83.82) (xy 152.4 83.82)) (stroke (width 0) (type default)) (uuid "89db3529-e457-5c9b-ad94-89bf0551c4b6"))
+	(wire (pts (xy 152.4 83.82) (xy 152.4 81.28)) (stroke (width 0) (type default)) (uuid "1d37abc1-e31b-5ad0-a923-273210df28d4"))
+	(wire (pts (xy 152.4 81.28) (xy 165.1 81.28)) (stroke (width 0) (type default)) (uuid "99eed6c0-d3e6-5757-8a04-cb3eea244ad4"))
+	(wire (pts (xy 172.72 81.28) (xy 180.34 81.28)) (stroke (width 0) (type default)) (uuid "8ff330dd-2b9b-5fc7-8a32-3acd243fa06a"))
+	(wire (pts (xy 137.16 88.9) (xy 152.4 88.9)) (stroke (width 0) (type default)) (uuid "5bc742d9-ef47-529d-b1ff-b83f67b04df9"))
+	(wire (pts (xy 152.4 88.9) (xy 152.4 91.44)) (stroke (width 0) (type default)) (uuid "f0bf85e2-e2c8-536c-9790-dcc150a3f8d5"))
+	(wire (pts (xy 152.4 91.44) (xy 165.1 91.44)) (stroke (width 0) (type default)) (uuid "673914aa-8f70-5e8f-abc8-13d25b86dfff"))
+	(wire (pts (xy 172.72 91.44) (xy 180.34 91.44)) (stroke (width 0) (type default)) (uuid "f2017f1f-ef85-51b7-ba02-615d20bdd5a6"))
+	(wire (pts (xy 137.16 93.98) (xy 149.86 93.98)) (stroke (width 0) (type default)) (uuid "3f078817-36d8-5599-a1bd-3983258650d1"))
+	(wire (pts (xy 149.86 93.98) (xy 149.86 101.6)) (stroke (width 0) (type default)) (uuid "e9131095-9058-5ab7-aa65-7db89f6362d4"))
+	(wire (pts (xy 149.86 101.6) (xy 165.1 101.6)) (stroke (width 0) (type default)) (uuid "ff9f1f9c-7234-562b-bc8a-4db28b56fac3"))
+	(wire (pts (xy 172.72 101.6) (xy 180.34 101.6)) (stroke (width 0) (type default)) (uuid "d075a9a9-bec4-5a12-87df-df614015304b"))
+	(embedded_fonts no)
+)
