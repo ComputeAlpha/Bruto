@@ -1,2 +1,2 @@
 # Bruto
-Nothing special Dev board for daily tinkering. DUO and MAX
+Nothing special Dev board for daily tinkering. DUO and QUOTTRO
